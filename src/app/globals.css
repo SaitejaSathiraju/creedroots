@@ -1,26 +1,137 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* === TYPOGRAPHY === */
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-playfair);
+
+  /* === COLORS — Stanford × Apple Palette === */
+  --color-navy-950: #060E1A;
+  --color-navy-900: #0A1628;
+  --color-navy-800: #0F1D35;
+  --color-navy-700: #142544;
+  --color-navy-600: #1B3160;
+  --color-navy-500: #264785;
+  --color-navy-400: #3B6BAD;
+
+  --color-gold-600: #B8922F;
+  --color-gold-500: #D4A843;
+  --color-gold-400: #E8C86A;
+  --color-gold-300: #F0D98E;
+  --color-gold-200: #F7EBC0;
+
+  --color-cream-100: #F9F6F0;
+  --color-cream-50: #FDFCF9;
+
+  --color-teal-600: #1F5F6A;
+  --color-teal-500: #2A7B88;
+  --color-teal-400: #3A9DAD;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* === BASE STYLES === */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FDFCF9;
+  color: #1A1A2E;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* === CUSTOM SCROLLBAR (Apple-like) === */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F6F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4A843;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8922F;
+}
+
+/* === SELECTION === */
+::selection {
+  background: rgba(212, 168, 67, 0.25);
+  color: #0A1628;
+}
+
+/* === UTILITY CLASSES === */
+.glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+}
+
+.glass-dark {
+  background: rgba(10, 22, 40, 0.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, #D4A843, #E8C86A);
+}
+
+.gradient-navy {
+  background: linear-gradient(180deg, #0A1628 0%, #142544 100%);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #D4A843, #E8C86A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* === GRID BACKGROUND PATTERN === */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(212, 168, 67, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 168, 67, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* === RADIAL GLOW === */
+.radial-glow {
+  background: radial-gradient(ellipse 600px 400px at center, rgba(212, 168, 67, 0.08), transparent);
+}
+
+/* === FLOATING ANIMATION === */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+/* === SECTION DIVIDER === */
+.section-divider {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #D4A843, #E8C86A);
+  border-radius: 999px;
 }
