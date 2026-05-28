@@ -15,35 +15,19 @@ interface Testimonial {
 
 const testimonials: Testimonial[] = [
   {
-    name: 'Dr. Priya Menon',
-    role: 'Research Scholar',
-    institution: 'Anna University',
+    name: 'Chaitanya Kodati',
+    role: 'Certified Scrum Master',
+    institution: 'Novartis',
     quote:
-      'CredoRoots helped me transform a disorganised draft into a structured, reviewer-ready manuscript. The academic tone polishing alone made a visible difference in the journal feedback.',
+      'I had the pleasure of collaborating with Sasank on a research paper titled "Smartphones and Their Impact on E-commerce." His exceptional writing, rich vocabulary, and sharp analytical thinking truly elevated the paper. His contribution helped us craft a compelling, insightful study, and I couldn\'t have asked for a better collaborator.',
     stars: 5,
   },
   {
-    name: 'Arjun Sharma',
-    role: 'MBA Candidate',
-    institution: 'IIM Indore',
+    name: 'Monica Aithabathula',
+    role: 'Service Analyst',
+    institution: 'Hi-Care',
     quote:
-      'I had the data but no idea how to frame the methodology. Their literature matrix synthesis gave me a clear research gap and a confident direction for my paper.',
-    stars: 5,
-  },
-  {
-    name: 'Ms. Kavitha Rajan',
-    role: 'Assistant Professor',
-    institution: 'Amrita Vishwa Vidyapeetham',
-    quote:
-      'Responsive, professional, and deeply knowledgeable. They guided me through the entire submission process — from formatting to response letters for reviewer comments.',
-    stars: 5,
-  },
-  {
-    name: 'Rohan Verma',
-    role: 'PhD Aspirant',
-    institution: 'BITS Pilani',
-    quote:
-      'The 30-day re-edit guarantee gave me real confidence. When a reviewer flagged a structural issue, CredoRoots turned it around within a week, at no extra cost.',
+      'He understands how to structure ideas, improve the quality of a paper, identify gaps, guide methodology, refine presentation, and help transform rough concepts into work that actually meets publication standards. He is not someone who simply "writes papers" — he mentors, assists, corrects, pushes for better quality, and genuinely invests himself in the process. If someone is looking for guidance in research paper development and publication preparation, I would confidently recommend CredoRoots.',
     stars: 5,
   },
 ]

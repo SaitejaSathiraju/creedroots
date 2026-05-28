@@ -140,22 +140,22 @@ export default function Navbar() {
             : 'bg-transparent',
         )}
       >
-        <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:h-[72px] md:px-8 lg:px-10">
+        <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 md:h-24 md:px-8 lg:px-10">
           {/* ── Logo ── */}
           <a
             href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
-            className="relative z-10 flex shrink-0 items-center gap-2.5"
+            className="relative z-10 flex shrink-0 items-center gap-3"
           >
             <Image
               src="/images/logo.jpg"
               alt="CredoRoots Advisory"
-              width={40}
-              height={40}
-              className="h-9 w-auto rounded-md md:h-10"
+              width={120}
+              height={120}
+              className="h-16 w-auto rounded-xl md:h-20"
               priority
             />
-            <span className="hidden text-[17px] font-semibold tracking-tight text-[#F9F6F0] sm:inline">
+            <span className="hidden text-xl font-semibold tracking-tight text-cream-100 sm:inline md:text-2xl">
               CredoRoots
             </span>
           </a>
