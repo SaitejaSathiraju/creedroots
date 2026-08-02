@@ -141,12 +141,12 @@ export default function Footer() {
                   WhatsApp
                 </span>
                 <a
-                  href="https://wa.me/919999999999"
+                  href="https://wa.me/918520937824"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="transition-colors duration-200 hover:text-gold-400"
                 >
-                  +91 99999 99999
+                  +91 85209 37824
                 </a>
               </li>
               <li>

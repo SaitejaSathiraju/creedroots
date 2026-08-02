@@ -34,6 +34,15 @@ const stats = [
   { value: '30-Day', label: 'Re-Edit Guarantee' },
 ];
 
+function scrollToSection(id: string) {
+  const target = document.querySelector(id);
+  if (target) {
+    const navHeight = 72;
+    const y = target.getBoundingClientRect().top + window.scrollY - navHeight;
+    window.scrollTo({ top: y, behavior: 'smooth' });
+  }
+}
+
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
@@ -82,6 +91,8 @@ export default function Hero() {
           className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
         >
           <button
+            type="button"
+            onClick={() => scrollToSection('#contact')}
             className={cn(
               'gradient-gold rounded-full px-8 py-4 text-sm font-semibold text-navy-900',
               'shadow-lg shadow-gold-500/20 transition-transform duration-200',
@@ -93,6 +104,8 @@ export default function Hero() {
           </button>
 
           <button
+            type="button"
+            onClick={() => scrollToSection('#services')}
             className={cn(
               'rounded-full border border-gold-500 px-8 py-4 text-sm font-semibold text-gold-400',
               'transition-colors duration-200',

@@ -27,7 +27,23 @@ const testimonials: Testimonial[] = [
     role: 'Service Analyst',
     institution: 'Hi-Care',
     quote:
-      'He understands how to structure ideas, improve the quality of a paper, identify gaps, guide methodology, refine presentation, and help transform rough concepts into work that actually meets publication standards. He is not someone who simply "writes papers" — he mentors, assists, corrects, pushes for better quality, and genuinely invests himself in the process. If someone is looking for guidance in research paper development and publication preparation, I would confidently recommend CredoRoots.',
+      'Sasank understands how to structure ideas, improve the quality of a paper, identify gaps, guide methodology, refine presentation, and help transform rough concepts into work that actually meets publication standards. Sasank is not someone who simply "writes papers" — he mentors, assists, corrects, pushes for better quality, and genuinely invests himself in the process. If someone is looking for guidance in research paper development and publication preparation, I would confidently recommend CredoRoots.',
+    stars: 5,
+  },
+  {
+    name: 'Director – Corporate & Career Services',
+    role: 'Great Lakes Institute of Management',
+    institution: '',
+    quote:
+      'During his journey as a management student, Sasank always demonstrated a strong inclination towards research and academic inquiry. I had the privilege of co-authoring a couple of research papers with him, which were subsequently published — a testament to his dedication, curiosity, and rigor. As he now embarks on his professional journey, supporting researchers in bringing their work to publication, I am delighted to see him channel his passion into a meaningful career. I wish him every success in this new chapter and am confident that he will continue to make significant contributions to the research community through his exceptional work and commitment to excellence.',
+    stars: 5,
+  },
+  {
+    name: 'Abhishek Saxena',
+    role: 'Manager',
+    institution: 'Razorpay',
+    quote:
+      'Research can often be a daunting and tedious process, but Sasank brought an infectious enthusiasm and a resilient problem-solving attitude to every hurdle we faced. He possesses a rare blend of creative thinking and academic discipline. He was instrumental in shaping our research narrative, resulting in a finalized paper that we are both immensely proud of. Beyond his sharp technical skills, Sasank is an excellent communicator and a deeply supportive collaborator. He is genuinely intrigued by the research world, and I recommend him for any future research endeavours or academic pursuits.',
     stars: 5,
   },
 ]
@@ -87,7 +103,7 @@ function TestimonialCard({
         <div>
           <p className="text-sm font-semibold text-navy-900">{t.name}</p>
           <p className="text-xs text-gray-400">
-            {t.role} · {t.institution}
+            {t.institution ? `${t.role} · ${t.institution}` : t.role}
           </p>
         </div>
       </div>

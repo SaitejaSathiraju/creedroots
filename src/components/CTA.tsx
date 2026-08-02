@@ -71,7 +71,7 @@ export default function CTA() {
           </motion.a>
 
           <motion.a
-            href="https://wa.me/919999999999?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20CredoRoots%20Advisory%20services."
+            href="https://wa.me/918520937824?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20CredoRoots%20Advisory%20services."
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.04 }}

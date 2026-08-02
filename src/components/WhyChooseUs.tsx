@@ -41,10 +41,10 @@ function useCountUp(end: number, duration: number = 1.8, inView: boolean) {
 /*  Data                                                                */
 /* ------------------------------------------------------------------ */
 const stats = [
-  { value: 100, suffix: '%', label: 'AI-Free Content' },
-  { value: 0,   suffix: '%', label: 'Plagiarism Guaranteed' },
-  { value: 30,  suffix: '-Day', label: 'Re-Edit Guarantee' },
-  { value: 2,   suffix: ' Rounds', label: 'Free Revisions' },
+  { value: 100, prefix: '',  suffix: '%', label: 'AI-Free Content' },
+  { value: 5,   prefix: '<', suffix: '%', label: 'Plagiarism' },
+  { value: 30,  prefix: '',  suffix: '-Day', label: 'Re-Edit Guarantee' },
+  { value: 2,   prefix: '',  suffix: ' Rounds', label: 'Free Revisions' },
 ];
 
 const usps = [
@@ -104,7 +104,7 @@ function StatItem({
     <div className="flex flex-1 items-center">
       <div className="flex w-full flex-col items-center py-4 text-center md:py-0">
         <span className="text-4xl font-bold tracking-tight text-gold-400 md:text-5xl">
-          {count}{stat.suffix}
+          {stat.prefix}{count}{stat.suffix}
         </span>
         <span className="mt-2 text-sm font-medium text-gray-200">{stat.label}</span>
       </div>

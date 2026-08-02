@@ -14,7 +14,7 @@ const faqs: FAQItem[] = [
   {
     question: 'Is the content 100% AI-free and plagiarism-free?',
     answer:
-      'Yes — absolutely. Every document we produce is written entirely by human experts with domain knowledge. We never use AI writing tools. All submissions come with an originality report confirming zero plagiarism, giving you full confidence during peer review.',
+      'Yes — absolutely. Every document we produce is written entirely by human experts with domain knowledge. We never use AI writing tools. All submissions come with an originality report confirming under 5% plagiarism, giving you full confidence during peer review.',
   },
   {
     question: 'What types of journals do you support for publication guidance?',
